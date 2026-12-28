@@ -221,26 +221,8 @@ dt {
 
 /* projects */
 article {
-    padding: 20px 0 30px;
-    border-top: 2px solid #211e19;
-}
-
-.project-label {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-}
-
-.live {
-    color: #7f2a22;
-    font-size: 0.9em;
-    font-weight: 600;
-}
-
-.live::before {
-    content: "●";
-    margin-right: 6px;
-    font-size: 0.8em;
+    padding: 30px 0 40px;
+    border-top: 1px solid #211e19;
 }
 
 article h3 {
@@ -249,13 +231,8 @@ article h3 {
     letter-spacing: -0.03em;
 }
 
-#lead-story h3 {
-    font-size: 2.7em;
-    font-weight: 400;
-}
-
 .summary {
-    max-width: 600px;
+    margin-top: 20px;
     font-size: 1.1em;
 }
 
@@ -276,35 +253,31 @@ article h3 {
     content: none;
 }
 
-#screenshots {
-    margin: 20px 0;
+.screenshots {
+    margin-top: 24px;
     padding: 16px;
     border-top: 1px solid #bcb29f;
     background-color: #ece3d2;
 }
 
-#tabs {
+.tabs {
     display: flex;
     flex-wrap: wrap;
     margin-bottom: 14px;
 }
 
-#tabs button:hover {
+.tabs button:hover {
     color: #7f2a22;
 }
 
-#tabs button[aria-pressed="true"] {
+.tabs button[aria-pressed="true"] {
     color: #ffffff;
     background-color: #211e19;
 }
 
 .panel img {
-    margin-bottom: 12px;
+    margin-bottom: 8px;
     border: 1px solid #bcb29f;
-}
-
-.panel p {
-    font-size: 0.95em;
 }
 
 details {
@@ -344,6 +317,23 @@ details ul {
 details li {
     margin-bottom: 8px;
     list-style: square;
+}
+
+/* tags with the tools of each project */
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.tags li {
+    padding: 3px 12px;
+    border: 1px solid #bcb29f;
+    color: #211e19;
+    background-color: #ece3d2;
+    font-size: 0.9em;
+    font-weight: 500;
 }
 
 /* skills */
@@ -436,16 +426,19 @@ footer {
 
     .panel:not([hidden]) {
         display: flex;
-        flex-wrap: wrap;
         justify-content: space-between;
+        gap: 12px;
     }
 
     .panel img {
-        width: 49%;
+        min-width: 0;
+        flex: 1;
+        align-self: flex-start;
     }
 
-    .panel p {
-        width: 100%;
+    #join img {
+        flex: none;
+        width: 60%;
     }
 
     #skill-columns {
@@ -521,36 +514,21 @@ footer {
         margin-bottom: 0;
     }
 
-    #project-columns {
+    article {
         display: flex;
         justify-content: space-between;
     }
 
-    #lead-story {
-        width: 57.5%;
+    .project-title {
+        width: 32%;
     }
 
-    #more-stories {
-        width: 39.5%;
-        border-left: 1px solid #bcb29f;
+    .project-info {
+        width: 64%;
     }
 
-    #more-stories article {
-        padding-left: 40px;
-    }
-
-    #planbite {
-        display: flex;
-        justify-content: space-between;
-        padding-bottom: 0;
-    }
-
-    #planbite div:first-child {
-        width: 40%;
-    }
-
-    #planbite div:last-child {
-        width: 57.5%;
+    .project-info .summary {
+        margin-top: 0;
     }
 
     .skill {

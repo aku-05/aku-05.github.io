@@ -77,134 +77,160 @@
                 <p>Four projects from my coursework at Fanshawe College.</p>
             </div>
 
-            <div id="project-columns">
-                <div id="lead-story">
-                    <article>
-                        <div class="project-label">
-                            <p class="label">Lead story · Course project</p>
-                            <p class="live">Live demo</p>
-                        </div>
-                        <h3>WebChat</h3>
-                        <p class="summary">A real-time chat app. Choose a username, join a room, and see messages, edits, and typing indicators as they happen.</p>
-
-                        <div id="screenshots">
-                            <div id="tabs" role="group" aria-label="Choose a screenshot">
-                                <button type="button" data-panel="conversation" aria-pressed="true">Conversation</button>
-                                <button type="button" data-panel="members" aria-pressed="false">Room members</button>
-                                <button type="button" data-panel="join" aria-pressed="false">Join screen</button>
-                            </div>
-
-                            <div class="panel" id="conversation">
-                                <img src="assets/webchat-chat-a.jpg" width="760" height="621" alt="The chat in the window of user test1, with an edited message and a note that test2 is typing">
-                                <img src="assets/webchat-chat-b.jpg" width="760" height="621" alt="The same chat in the window of user test2">
-                                <p>Two browsers in the same room. Messages, edits, and typing status appear on both sides.</p>
-                            </div>
-                            <div class="panel" id="members" hidden>
-                                <img src="assets/webchat-members-a.jpg" width="760" height="621" alt="The side menu with the two users who are in the room">
-                                <img src="assets/webchat-members-b.jpg" width="760" height="621" alt="A message marked as deleted next to an edited message">
-                                <p>The side menu lists everyone in the room. Edited and deleted messages are marked for everyone.</p>
-                            </div>
-                            <div class="panel" id="join" hidden>
-                                <img src="assets/webchat-join.jpg" width="760" height="621" alt="The join screen with fields for user name and room name">
-                                <p>Pick a user name and a room name. The server rejects a name that is already taken.</p>
-                            </div>
-                        </div>
-
-                        <ul class="tech">
-                            <li>React</li>
-                            <li>Material UI</li>
-                            <li>Vite</li>
-                            <li>Node.js</li>
-                            <li>Express</li>
-                            <li>Socket.IO</li>
-                        </ul>
-                        <p class="links">
-                            <a class="link" href="https://webchat-aku.onrender.com/" target="_blank" rel="noopener">Open live demo</a>
-                            <span>The first load may take a minute.</span>
-                        </p>
-                        <details>
-                            <summary>Project details</summary>
-                            <ul>
-                                <li>Rooms are created on demand, and usernames are unique.</li>
-                                <li>Each room has a member list and live “is typing…” indicators.</li>
-                                <li>You can edit or delete your last message with <code>/edit</code> and <code>/del</code>.</li>
-                                <li>The Express server also serves the built React app, so the whole project is one deployment.</li>
-                                <li>The source code is private, but I’m happy to walk through it in an interview.</li>
-                            </ul>
-                        </details>
-                    </article>
-                </div>
-
-                <div id="more-stories">
-                    <article>
-                        <p class="label">Team project · 5 people</p>
-                        <h3>Dating App</h3>
-                        <p class="summary">A matchmaking web app with member profiles, ranked matches, and a contact reveal. I worked on the backend logic and member-facing pages.</p>
-                        <ul class="tech">
-                            <li>C#</li>
-                            <li>ASP.NET Core</li>
-                            <li>Vue 3</li>
-                            <li>PostgreSQL</li>
-                        </ul>
-                        <p class="links">
-                            <a class="link" href="https://datingapp.minte.tech" target="_blank" rel="noopener">Live demo</a>
-                            <a class="link" href="https://github.com/DragonScripter/DatingApp" target="_blank" rel="noopener">Team repository</a>
-                            <a class="link" href="https://github.com/DragonScripter/DatingApp/pulls?q=is%3Apr+author%3Aaku-05" target="_blank" rel="noopener">My pull requests</a>
-                        </p>
-                        <details>
-                            <summary>Project details</summary>
-                            <ul>
-                                <li>I wrote the JWT validation that identifies the signed-in user.</li>
-                                <li>I built the ranked-matches endpoint, which scores people by the skills each one has and wants, and the contact reveal.</li>
-                                <li>Free members, paid members, and the product manager see different data and pages. The API and the interface both enforce this.</li>
-                                <li>In Vue 3 and TypeScript, I built signup, profile setup, the matches page, and the dashboard statistics.</li>
-                                <li>Teammates built the login page, the styling, and the Docker setup. We used feature branches and pull requests with code review.</li>
-                            </ul>
-                        </details>
-                    </article>
-
-                    <article>
-                        <p class="label">Course project · Demo in progress</p>
-                        <h3>Travel Advisories</h3>
-                        <p class="summary">Search for any country, read its current travel advisory, and bookmark the countries you care about.</p>
-                        <ul class="tech">
-                            <li>React</li>
-                            <li>Express</li>
-                            <li>MongoDB</li>
-                            <li>REST API</li>
-                        </ul>
-                        <details>
-                            <summary>Project details</summary>
-                            <ul>
-                                <li>The country search has autocomplete.</li>
-                                <li>The Express API merges advisory and country data and stores it in MongoDB.</li>
-                                <li>Bookmarks are saved in the database, and a refresh route reloads the data.</li>
-                            </ul>
-                        </details>
-                    </article>
-                </div>
-            </div>
-
-            <article id="planbite">
-                <div>
+            <article>
+                <div class="project-title">
                     <p class="label">Team project · 4 people</p>
                     <h3>PlanBite</h3>
+                    <p class="links">
+                        <a class="link" href="https://planbite-dynamite.netlify.app/" target="_blank" rel="noopener">Live demo</a>
+                        <a class="link" href="https://github.com/aku-05/PlanBite" target="_blank" rel="noopener">Team repository</a>
+                        <span>Admin demo available on request.</span>
+                    </p>
                 </div>
-                <div>
-                    <p class="summary">A recipe website that ranks recipes by how well they match the ingredients, kitchen equipment, and mealtime you pick.</p>
-                    <ul class="tech">
+                <div class="project-info">
+                    <p class="summary">A recipe website that helps you decide what to cook with what you already have. Choose your ingredients, equipment, and mealtime to see the best matches, then plan your meals and get a shopping list.</p>
+                    <ul class="tags">
                         <li>Vue 3</li>
                         <li>TypeScript</li>
+                        <li>Vite</li>
                         <li>Supabase</li>
+                        <li>PostgreSQL</li>
+                        <li>Netlify</li>
+                    </ul>
+                    <div class="screenshots">
+                        <div class="tabs" role="group" aria-label="Choose a PlanBite screenshot">
+                            <button type="button" data-panel="pb-home" aria-pressed="true">Find recipes</button>
+                            <button type="button" data-panel="pb-plan" aria-pressed="false">Meal plan</button>
+                            <button type="button" data-panel="pb-suggest" aria-pressed="false">Suggest a recipe</button>
+                            <button type="button" data-panel="pb-admin" aria-pressed="false">Admin page</button>
+                        </div>
+                        <div class="panel" id="pb-home">
+                            <img src="assets/planbite-home.jpg" width="1400" height="720" alt="The PlanBite home page with a search box, ingredient filters, and recipe photos">
+                        </div>
+                        <div class="panel" id="pb-plan" hidden>
+                            <img src="assets/planbite-plan.jpg" width="1400" height="684" alt="A meal plan with three recipes, their combined nutrition, and a shopping list">
+                        </div>
+                        <div class="panel" id="pb-suggest" hidden>
+                            <img src="assets/planbite-suggest.jpg" width="1400" height="718" alt="The form for suggesting a new recipe">
+                        </div>
+                        <div class="panel" id="pb-admin" hidden>
+                            <img src="assets/planbite-admin.jpg" width="1400" height="585" alt="The admin overview with recipe, search, and rating statistics">
+                        </div>
+                    </div>
+                    <details>
+                        <summary>Project details</summary>
+                        <ul>
+                            <li>Recipes are ranked by how well they match your ingredients and equipment.</li>
+                            <li>The meal plan adds up the nutrition, makes a shopping list, and can be downloaded as a PDF.</li>
+                            <li>Visitors can rate recipes and suggest new ones without an account.</li>
+                            <li>Admins sign in to manage recipes, review suggestions, and see site statistics.</li>
+                            <li>Nutrition values are estimates based on Health Canada’s Canadian Nutrient File.</li>
+                        </ul>
+                    </details>
+                </div>
+            </article>
+
+            <article>
+                <div class="project-title">
+                    <p class="label">Course project</p>
+                    <h3>WebChat</h3>
+                    <p class="links">
+                        <a class="link" href="https://webchat-aku.onrender.com/" target="_blank" rel="noopener">Live demo</a>
+                        <span>The first load may take a minute.</span>
+                    </p>
+                </div>
+                <div class="project-info">
+                    <p class="summary">A real-time chat app. Choose a username, join a room, and see messages, edits, and typing indicators as they happen.</p>
+                    <ul class="tags">
+                        <li>React</li>
+                        <li>Material UI</li>
+                        <li>Vite</li>
+                        <li>Node.js</li>
+                        <li>Express</li>
+                        <li>Socket.IO</li>
+                    </ul>
+                    <div class="screenshots">
+                        <div class="tabs" role="group" aria-label="Choose a WebChat screenshot">
+                            <button type="button" data-panel="conversation" aria-pressed="true">Conversation</button>
+                            <button type="button" data-panel="members" aria-pressed="false">Room members</button>
+                            <button type="button" data-panel="join" aria-pressed="false">Join screen</button>
+                        </div>
+                        <div class="panel" id="conversation">
+                            <img src="assets/webchat-chat-a.jpg" width="760" height="621" alt="The chat in the window of user test1, with an edited message and a note that test2 is typing">
+                            <img src="assets/webchat-chat-b.jpg" width="760" height="621" alt="The same chat in the window of user test2">
+                        </div>
+                        <div class="panel" id="members" hidden>
+                            <img src="assets/webchat-members-a.jpg" width="760" height="621" alt="The side menu with the two users who are in the room">
+                            <img src="assets/webchat-members-b.jpg" width="760" height="621" alt="A message marked as deleted next to an edited message">
+                        </div>
+                        <div class="panel" id="join" hidden>
+                            <img src="assets/webchat-join.jpg" width="760" height="621" alt="The join screen with fields for user name and room name">
+                        </div>
+                    </div>
+                    <details>
+                        <summary>Project details</summary>
+                        <ul>
+                            <li>Rooms are created on demand, and usernames are unique.</li>
+                            <li>Each room has a member list and live “is typing…” indicators.</li>
+                            <li>You can edit or delete your last message with <code>/edit</code> and <code>/del</code>.</li>
+                            <li>The Express server also serves the built React app, so the whole project is one deployment.</li>
+                            <li>The source code is private, but I’m happy to walk through it in an interview.</li>
+                        </ul>
+                    </details>
+                </div>
+            </article>
+
+            <article>
+                <div class="project-title">
+                    <p class="label">Team project · 5 people</p>
+                    <h3>Dating App</h3>
+                    <p class="links">
+                        <a class="link" href="https://datingapp.minte.tech" target="_blank" rel="noopener">Live demo</a>
+                        <a class="link" href="https://github.com/DragonScripter/DatingApp" target="_blank" rel="noopener">Team repository</a>
+                        <a class="link" href="https://github.com/DragonScripter/DatingApp/pulls?q=is%3Apr+author%3Aaku-05" target="_blank" rel="noopener">My pull requests</a>
+                    </p>
+                </div>
+                <div class="project-info">
+                    <p class="summary">A matchmaking web app with member profiles, ranked matches, and a contact reveal. I worked on the backend logic and member-facing pages.</p>
+                    <ul class="tags">
+                        <li>C#</li>
+                        <li>ASP.NET Core</li>
+                        <li>Vue 3</li>
+                        <li>TypeScript</li>
                         <li>PostgreSQL</li>
                     </ul>
                     <details>
                         <summary>Project details</summary>
                         <ul>
-                            <li>A PostgreSQL function scores each recipe: 70% for ingredients and 30% for equipment. Mealtime is a filter.</li>
-                            <li>Visitors can rate recipes, suggest new ones, and get combined nutrition and a shopping list, all without an account.</li>
-                            <li>Admins sign in to manage recipes, approve suggestions, and see site statistics.</li>
-                            <li>Nutrition values come from Health Canada’s Canadian Nutrient File.</li>
+                            <li>I wrote the JWT validation that identifies the signed-in user.</li>
+                            <li>I built the ranked-matches endpoint, which scores people by the skills each one has and wants, and the contact reveal.</li>
+                            <li>Free members, paid members, and the product manager see different data and pages. The API and the interface both enforce this.</li>
+                            <li>In Vue 3 and TypeScript, I built signup, profile setup, the matches page, and the dashboard statistics.</li>
+                            <li>Teammates built the login page, the styling, and the Docker setup. We used feature branches and pull requests with code review.</li>
+                        </ul>
+                    </details>
+                </div>
+            </article>
+
+            <article>
+                <div class="project-title">
+                    <p class="label">Course project · Demo in progress</p>
+                    <h3>Travel Advisories</h3>
+                </div>
+                <div class="project-info">
+                    <p class="summary">Search for any country, read its current travel advisory, and bookmark the countries you care about.</p>
+                    <ul class="tags">
+                        <li>React</li>
+                        <li>Express</li>
+                        <li>MongoDB</li>
+                        <li>REST API</li>
+                    </ul>
+                    <details>
+                        <summary>Project details</summary>
+                        <ul>
+                            <li>The country search has autocomplete.</li>
+                            <li>The Express API merges advisory and country data and stores it in MongoDB.</li>
+                            <li>Bookmarks are saved in the database, and a refresh route reloads the data.</li>
                         </ul>
                     </details>
                 </div>

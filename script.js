@@ -1,14 +1,17 @@
-// ---- WebChat screenshots: show the panel of the button that was clicked ----
-const tabs = document.querySelectorAll('#tabs button');
-const panels = document.querySelectorAll('.panel');
+// ---- project screenshots: show the panel of the button that was clicked ----
+// Every project has its own group of buttons and panels.
+document.querySelectorAll('.screenshots').forEach(function (group) {
+    const tabs = group.querySelectorAll('.tabs button');
+    const panels = group.querySelectorAll('.panel');
 
-tabs.forEach(function (tab) {
-    tab.addEventListener('click', function () {
-        tabs.forEach(function (other) {
-            other.setAttribute('aria-pressed', other === tab);
-        });
-        panels.forEach(function (panel) {
-            panel.hidden = panel.id !== tab.dataset.panel;
+    tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+            tabs.forEach(function (other) {
+                other.setAttribute('aria-pressed', other === tab);
+            });
+            panels.forEach(function (panel) {
+                panel.hidden = panel.id !== tab.dataset.panel;
+            });
         });
     });
 });
