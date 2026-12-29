@@ -183,8 +183,10 @@ nav a:hover {
     padding: 40px 0;
 }
 
-#intro-text h2 {
-    margin: 8px 0 18px;
+#lead {
+    margin: 12px 0 24px;
+    color: #211e19;
+    font: 1.6em/1.35 'Playfair Display', Garamond, georgia, serif;
 }
 
 #glance {
@@ -480,16 +482,8 @@ footer {
         width: 66%;
     }
 
-    #intro-text p {
-        font-size: 1.15em;
-    }
-
-    #intro-text .label {
-        font-size: 0.85em;
-    }
-
-    #intro-text .links {
-        font-size: 1em;
+    #intro-text #lead {
+        font-size: 2.3em;
     }
 
     #glance {
