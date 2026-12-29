@@ -13,18 +13,23 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;0,800;1,400&display=swap">
     <link rel="stylesheet" href="style.css">
+    <noscript><style>#menu { display: block; position: static; } #menu-button { display: none; }</style></noscript>
 </head>
 <body>
     <header id="top">
         <div id="edition">
             <p>December 2026</p>
-            <p>London, Ontario</p>
+            <p id="city">London, Ontario</p>
+            <button type="button" id="menu-button" aria-expanded="false" aria-controls="menu">
+                <span id="menu-text">Menu</span>
+                <span id="menu-icon" aria-hidden="true"></span>
+            </button>
         </div>
 
         <h1>The Aku Gazette<span class="red">.</span></h1>
         <p id="tagline">The personal portfolio of Akyikat Kurmanbekova</p>
 
-        <nav aria-label="Main">
+        <nav id="menu" aria-label="Main">
             <ul>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -67,12 +72,7 @@
 
         <!-- projects -->
         <section id="projects">
-            <div class="section-title">
-                <div>
-                    <h2>Selected projects</h2>
-                </div>
-                <p>Projects from my coursework at Fanshawe College and my own time.</p>
-            </div>
+            <h2>Projects</h2>
 
             <article>
                 <div class="project-title">
@@ -117,7 +117,8 @@
                     <details>
                         <summary>Project details</summary>
                         <ul>
-                            <li>I led the recipe browsing, search, and PDF download, and designed the layout with a teammate.</li>
+                            <li>I led the recipe browsing, search, and PDF download.</li>
+                            <li>I worked on the admin side, including the overview page with charts, and improved the layout.</li>
                             <li>I also managed our GitHub repository. We planned five sprints in Jira and reviewed each other’s code.</li>
                             <li>Recipes are ranked by how well they match your ingredients and equipment.</li>
                             <li>The meal plan adds up the nutrition, makes a shopping list, and can be downloaded as a PDF.</li>
@@ -233,12 +234,7 @@
 
         <!-- skills -->
         <section id="skills">
-            <div class="section-title">
-                <div>
-                    <h2>Skills</h2>
-                </div>
-                <p>Languages, frameworks, and tools I use in my projects and coursework.</p>
-            </div>
+            <h2>Skills</h2>
 
             <div id="skill-columns">
                 <div class="skill">

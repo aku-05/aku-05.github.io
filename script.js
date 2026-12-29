@@ -1,3 +1,32 @@
+// ---- menu on phones ----
+const menuButton = document.getElementById('menu-button');
+const menuText = document.getElementById('menu-text');
+const menu = document.getElementById('menu');
+
+function showMenu(isOpen) {
+    menu.classList.toggle('open', isOpen);
+    menuButton.setAttribute('aria-expanded', isOpen);
+    menuText.textContent = isOpen ? 'Close' : 'Menu';
+}
+
+menuButton.addEventListener('click', function () {
+    showMenu(!menu.classList.contains('open'));
+});
+
+// close it after a link is chosen, after a click outside, or with Escape
+document.addEventListener('click', function (event) {
+    const isLink = event.target.closest('#menu a');
+    const isInside = event.target.closest('#menu, #menu-button');
+    if (isLink || !isInside) showMenu(false);
+});
+
+document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape' && menu.classList.contains('open')) {
+        showMenu(false);
+        menuButton.focus();
+    }
+});
+
 // ---- project screenshots: show the panel of the button that was clicked ----
 // Every project has its own group of buttons and panels.
 document.querySelectorAll('.screenshots').forEach(function (group) {

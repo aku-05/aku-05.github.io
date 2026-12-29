@@ -5,10 +5,12 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 60px;
 }
 
 body {
     margin: 0;
+    padding-top: 52px;
     color: #4a453d;
     background-color: #f9f2e6;
     background-image: url(assets/oldpaper.jpeg);
@@ -31,9 +33,9 @@ h1, h2, h3 {
 }
 
 h1 {
-    margin-top: 30px;
+    margin-top: 26px;
     text-align: center;
-    font-size: 2.7em;
+    font-size: 11.4vw;
     font-weight: 800;
     letter-spacing: -0.04em;
 }
@@ -119,7 +121,7 @@ button {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 14px 28px;
+    gap: 14px 18px;
     margin-top: 20px;
 }
 
@@ -138,39 +140,86 @@ button {
 /* top of the newspaper */
 #edition {
     display: flex;
-    flex-wrap: wrap;
     justify-content: space-between;
-    margin-top: 26px;
-    padding: 10px 0;
-    border-top: 1px solid #211e19;
+    align-items: center;
+    position: fixed;
+    z-index: 2;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 52px;
+    padding: 0 20px;
     border-bottom: 1px solid #211e19;
+    background: #f9f2e6 url(assets/oldpaper.jpeg);
+    background-blend-mode: multiply;
     font-size: 0.8em;
     font-weight: 500;
     letter-spacing: 0.14em;
     text-transform: uppercase;
 }
 
+#city {
+    display: none;
+}
+
+/* menu button, only on phones */
+#menu-button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 48px;
+    margin-right: -10px;
+    padding: 0 10px;
+    letter-spacing: inherit;
+    text-transform: inherit;
+}
+
+#menu-icon {
+    width: 22px;
+    height: 14px;
+    border-top: 2px solid #211e19;
+    border-bottom: 2px solid #211e19;
+    background: linear-gradient(#211e19, #211e19) center / 100% 2px no-repeat;
+}
+
+#menu-button[aria-expanded="true"] #menu-icon {
+    height: 2px;
+    border-bottom: none;
+}
+
 #tagline {
-    margin: 12px 0 28px;
+    margin: 10px 0 0;
+    padding-bottom: 22px;
+    border-bottom: 4px double #211e19;
     text-align: center;
-    font: italic 1.15em/1.4 'Playfair Display', Garamond, georgia, serif;
+    font: italic 1.05em/1.4 'Playfair Display', Garamond, georgia, serif;
 }
 
 nav {
-    padding: 14px 0;
-    border-top: 4px double #211e19;
+    display: none;
+    position: fixed;
+    z-index: 1;
+    top: 52px;
+    left: 0;
+    right: 0;
+    padding: 6px 20px 12px;
     border-bottom: 4px double #211e19;
+    background: #f9f2e6 url(assets/oldpaper.jpeg);
+    background-blend-mode: multiply;
 }
 
-nav ul {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 8px 26px;
+nav.open {
+    display: block;
 }
 
 nav a {
+    display: block;
+    padding: 13px 0;
     font-weight: 600;
+}
+
+nav li + li {
+    border-top: 1px solid #bcb29f;
 }
 
 nav a:hover {
@@ -209,16 +258,8 @@ dt {
 
 /* sections */
 #projects, #skills, #about {
-    padding: 44px 0;
+    padding: 34px 0;
     border-top: 1px solid #211e19;
-}
-
-.section-title {
-    margin-bottom: 30px;
-}
-
-.section-title h2 {
-    margin: 4px 0 12px;
 }
 
 /* projects */
@@ -257,15 +298,20 @@ article h3 {
 
 .screenshots {
     margin-top: 24px;
-    padding: 16px;
+    padding-top: 12px;
     border-top: 1px solid #bcb29f;
-    background-color: #ece3d2;
 }
 
 .tabs {
     display: flex;
     flex-wrap: wrap;
     margin-bottom: 14px;
+}
+
+.tabs button {
+    flex: 1 1 auto;
+    padding: 10px 6px;
+    font-size: 0.93em;
 }
 
 .tabs button:hover {
@@ -282,8 +328,13 @@ article h3 {
     border: 1px solid #bcb29f;
 }
 
+/* one picture is enough on a phone */
+.panel img + img {
+    display: none;
+}
+
 details {
-    margin-top: 20px;
+    margin-top: 16px;
     border-top: 1px solid #bcb29f;
 }
 
@@ -350,8 +401,8 @@ details li {
 }
 
 /* about */
-#about h2 {
-    margin: 4px 0 24px;
+#projects h2, #skills h2, #about h2 {
+    margin: 0 0 22px;
 }
 
 #about-text p {
@@ -422,6 +473,84 @@ footer {
 
 /* tablet version */
 @media screen and (min-width: 480px) {
+    html {
+        scroll-padding-top: 0;
+    }
+
+    body {
+        padding-top: 0;
+    }
+
+    #edition {
+        position: static;
+        height: auto;
+        margin-top: 26px;
+        padding: 10px 0;
+        border-top: 1px solid #211e19;
+        background: none;
+    }
+
+    #city {
+        display: block;
+    }
+
+    #menu-button {
+        display: none;
+    }
+
+    #tagline {
+        margin: 12px 0 28px;
+        padding: 0;
+        border: none;
+        font-size: 1.15em;
+    }
+
+    nav, nav.open {
+        display: block;
+        position: static;
+        padding: 14px 0;
+        border-top: 4px double #211e19;
+        background: none;
+    }
+
+    nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 26px;
+    }
+
+    nav a {
+        padding: 0;
+    }
+
+    nav li + li {
+        border: none;
+    }
+
+    .links {
+        gap: 14px 28px;
+    }
+
+    .screenshots {
+        padding: 16px;
+        background-color: #ece3d2;
+    }
+
+    .tabs button {
+        flex: none;
+        padding: 14px 12px;
+        font-size: 1em;
+    }
+
+    .panel img + img {
+        display: block;
+    }
+
+    #projects, #skills, #about {
+        padding: 44px 0;
+    }
+
     h1 {
         font-size: 4em;
     }
@@ -491,21 +620,6 @@ footer {
         margin-top: 0;
         padding-left: 25px;
         border-left: 1px solid #bcb29f;
-    }
-
-    .section-title {
-        display: flex;
-        justify-content: space-between;
-        align-items: flex-end;
-    }
-
-    .section-title > p {
-        max-width: 490px;
-        margin-bottom: 12px;
-    }
-
-    .section-title h2 {
-        margin-bottom: 0;
     }
 
     article {
