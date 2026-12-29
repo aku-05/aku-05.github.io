@@ -83,9 +83,9 @@ button {
     cursor: pointer;
 }
 
-/* small red titles above the headings */
+/* small titles above the headings */
 .label {
-    color: #7f2a22;
+    color: #4a453d;
     font: 500 0.85em/1.6 'DM Sans', arial, sans-serif;
     letter-spacing: 0.16em;
     text-transform: uppercase;
@@ -184,7 +184,7 @@ nav a:hover {
 }
 
 #lead {
-    margin: 12px 0 24px;
+    margin: 0 0 24px;
     color: #211e19;
     font: 1.6em/1.35 'Playfair Display', Garamond, georgia, serif;
 }
@@ -247,7 +247,7 @@ article h3 {
 .tech li::after {
     content: "·";
     margin: 0 12px;
-    color: #7f2a22;
+    color: #211e19;
     font-weight: 600;
 }
 
