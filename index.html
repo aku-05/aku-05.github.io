@@ -74,7 +74,7 @@
                     <p class="label">01 / Project desk</p>
                     <h2>Selected projects</h2>
                 </div>
-                <p>Three projects from my coursework at Fanshawe College.</p>
+                <p>Projects from my coursework at Fanshawe College and my own time.</p>
             </div>
 
             <article>
@@ -132,6 +132,57 @@
 
             <article>
                 <div class="project-title">
+                    <p class="label">Personal project</p>
+                    <h3>Sun &amp; Moon</h3>
+                    <p class="links">
+                        <a class="link" href="https://aku-05.github.io/sun_moon/" target="_blank" rel="noopener">Live demo</a>
+                        <a class="link" href="https://github.com/aku-05/sun_moon" target="_blank" rel="noopener">Repository</a>
+                        <span>The first load may take a minute.</span>
+                    </p>
+                </div>
+                <div class="project-info">
+                    <p class="summary">Choose a city and see its sky: sunrise, sunset, moon phase, and a moon calendar. The picture changes between day, sunset, and night.</p>
+                    <ul class="tags">
+                        <li>C#</li>
+                        <li>ASP.NET Core</li>
+                        <li>React</li>
+                        <li>TypeScript</li>
+                        <li>Vite</li>
+                        <li>xUnit</li>
+                        <li>Docker</li>
+                        <li>GitHub Actions</li>
+                    </ul>
+                    <div class="screenshots">
+                        <div class="tabs" role="group" aria-label="Choose a Sun &amp; Moon screenshot">
+                            <button type="button" data-panel="sm-night" aria-pressed="true">Night</button>
+                            <button type="button" data-panel="sm-day" aria-pressed="false">Day</button>
+                            <button type="button" data-panel="sm-calendar" aria-pressed="false">Moon calendar</button>
+                        </div>
+                        <div class="panel" id="sm-night">
+                            <img src="assets/sunmoon-night.jpg" width="1400" height="629" alt="The night sky of London, Ontario with stars and the moon in its current phase">
+                        </div>
+                        <div class="panel" id="sm-day" hidden>
+                            <img src="assets/sunmoon-day.jpg" width="1400" height="629" alt="The sky of London, Ontario at noon with the sun above the hills">
+                        </div>
+                        <div class="panel" id="sm-calendar" hidden>
+                            <img src="assets/sunmoon-calendar.jpg" width="1400" height="665" alt="Sunrise and sunset times, moon details, and the moon phase for every day of the month">
+                        </div>
+                    </div>
+                    <details>
+                        <summary>Project details</summary>
+                        <ul>
+                            <li>The C# server calculates the sun and moon times itself, without an outside service.</li>
+                            <li>Tests compare the results with an astronomy library.</li>
+                            <li>A slider shows the sky at any time of the day.</li>
+                            <li>Favourite cities are saved in the browser.</li>
+                            <li>GitHub Actions runs the tests and publishes the page after every push.</li>
+                        </ul>
+                    </details>
+                </div>
+            </article>
+
+            <article>
+                <div class="project-title">
                     <p class="label">Course project</p>
                     <h3>WebChat</h3>
                     <p class="links">
@@ -175,30 +226,6 @@
                             <li>You can edit or delete your last message with <code>/edit</code> and <code>/del</code>.</li>
                             <li>The Express server also serves the built React app, so the whole project is one deployment.</li>
                             <li>The source code is private, but I’m happy to walk through it in an interview.</li>
-                        </ul>
-                    </details>
-                </div>
-            </article>
-
-            <article>
-                <div class="project-title">
-                    <p class="label">Course project · Demo in progress</p>
-                    <h3>Travel Advisories</h3>
-                </div>
-                <div class="project-info">
-                    <p class="summary">Search for any country, read its current travel advisory, and bookmark the countries you care about.</p>
-                    <ul class="tags">
-                        <li>React</li>
-                        <li>Express</li>
-                        <li>MongoDB</li>
-                        <li>REST API</li>
-                    </ul>
-                    <details>
-                        <summary>Project details</summary>
-                        <ul>
-                            <li>The country search has autocomplete.</li>
-                            <li>The Express API merges advisory and country data and stores it in MongoDB.</li>
-                            <li>Bookmarks are saved in the database, and a refresh route reloads the data.</li>
                         </ul>
                     </details>
                 </div>
